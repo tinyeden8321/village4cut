@@ -122,7 +122,7 @@
             <div class="grid grid-cols-3 gap-2.5" id="layoutModeGroup">
               <button type="button" data-layout="1" class="layout-btn p-3 rounded-2xl border-2 border-stone-200 bg-stone-50 hover:bg-stone-100 text-left transition">
                 <div class="font-bold text-sm text-stone-800">1명 (큰 1줄)</div>
-                <div class="text-xs text-stone-500 mt-0.5">대형</div>
+                <div class="text-xs text-stone-500 mt-0.5">어르신 선물용 대형</div>
               </button>
               <button type="button" data-layout="2" class="layout-btn p-3 rounded-2xl border-2 border-emerald-600 bg-emerald-50/70 text-left transition">
                 <div class="font-bold text-sm text-emerald-900">2명 (같은 2줄)</div>
@@ -144,7 +144,7 @@
             <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5" id="themeGroup">
               <button type="button" data-theme="christmas1"
                 class="theme-btn group p-2 rounded-2xl border-2 border-emerald-600 bg-emerald-50/60 flex flex-col items-center gap-1.5 transition">
-                <img src="cristmas1.png" alt="크리스마스 1" class="w-10 h-10 rounded-lg object-cover border border-stone-300 shadow-inner bg-stone-100" />
+                <img src="christmas1.png" alt="크리스마스 1" class="w-10 h-10 rounded-lg object-cover border border-stone-300 shadow-inner bg-stone-100" />
                 <span class="text-xs font-bold text-stone-800">크리스마스 1</span>
               </button>
               <button type="button" data-theme="christmas2"
@@ -164,7 +164,7 @@
               </button>
               <button type="button" data-theme="gradu1"
                 class="theme-btn group p-2 rounded-2xl border-2 border-stone-200 bg-white hover:bg-stone-50 flex flex-col items-center gap-1.5 transition col-span-2 sm:col-span-1">
-                <img src="gradu.png" alt="졸업/축제" class="w-10 h-10 rounded-lg object-cover border border-stone-300 shadow-inner bg-stone-100" />
+                <img src="gradu1.png" alt="졸업/축제" class="w-10 h-10 rounded-lg object-cover border border-stone-300 shadow-inner bg-stone-100" />
                 <span class="text-xs font-bold text-stone-800">졸업/축제</span>
               </button>
             </div>
@@ -389,20 +389,20 @@
   <canvas id="printCanvas" width="1200" height="1776" class="hidden"></canvas>
 
   <script>
-    // 깃허브에 올린 5개 테마 이미지 파일 설정
+    // 깃허브 저장소 실제 파일명과 100% 일치
     const THEME_CONFIG = {
-      cristmas1:  { label: '크리스마스 1', file: 'cristmas1.png' },
+      christmas1: { label: '크리스마스 1', file: 'christmas1.png' },
       christmas2: { label: '크리스마스 2', file: 'christmas2.png' },
       winter1:    { label: '겨울 1',       file: 'winter1.png' },
       winter2:    { label: '겨울 2',       file: 'winter2.png' },
-      gradu:      { label: '졸업/축제',    file: 'gradu.png' }
+      gradu1:     { label: '졸업/축제',    file: 'gradu1.png' }
     };
 
     const themeImages = {};
 
     const state = {
       layoutMode: 2,
-      theme: 'cristmas1',
+      theme: 'christmas1',
       customBgImg: null,
       customBgMode: 'full-sheet',
       customTextColor: 'dark',
