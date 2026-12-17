@@ -543,7 +543,7 @@
       const y = now.getFullYear();
       const m = String(now.getMonth() + 1).padStart(2, '0');
       const d = String(now.getDate()).padStart(2, '0');
-      return `${y}.${m}.${d} · 고창 마을 기록단`;
+      return `y.{m}.${d} · 고창 마을 기록단`;
     }
 
     // 전역 상태 객체
@@ -1203,9 +1203,9 @@
           }
         };
         if (img) {
-          mini.innerHTML = `<img src="${img.src}" class="w-full h-full object-cover" /><span class="absolute bottom-1 right-1 px-1.5 py-0.2 bg-black/70 text-[10px] font-bold rounded text-white">${i + 1}</span>`;
+          mini.innerHTML = `<img src="img.src"class="w-fullh-fullobject-cover"/><spanclass="absolutebottom-1right-1px-1.5py-0.2bg-black/70text-[10px]font-boldroundedtext-white">{i + 1}</span>`;
         } else {
-          mini.innerHTML = `<span class="text-xs font-bold ${isCurrent ? 'text-emerald-300' : 'text-stone-400'}">${i + 1}컷</span>`;
+          mini.innerHTML = `<span class="text-xs font-bold isCurrent?'text-emerald-300':'text-stone-400'">{i + 1}컷</span>`;
         }
         modalMini.appendChild(mini);
       }
@@ -1434,7 +1434,7 @@
     function downloadPostcard() {
       renderCanvas();
       const now = new Date();
-      const stamp = `${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, '0')}${String(now.getDate()).padStart(2, '0')}_${String(now.getHours()).padStart(2, '0')}${String(now.getMinutes()).padStart(2, '0')}`;
+      const stamp = `now.getFullYear(){String(now.getMonth() + 1).padStart(2, '0')}${String(now.getDate()).padStart(2, '0')}_${String(now.getHours()).padStart(2, '0')}${String(now.getMinutes()).padStart(2, '0')}`;
       const filename = `우리마을네컷_${stamp}.png`;
 
       try {
@@ -1731,3 +1731,6 @@
   </script>
 </body>
 </html>
+
+
+      
